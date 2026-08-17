@@ -1,27 +1,3 @@
-<<<<<<< HEAD
-const slides = [...document.querySelectorAll('.slide')];
-const dots = [...document.querySelectorAll('.dot')];
-const title = document.querySelector('#slideTitle');
-const copy = document.querySelector('#slideCopy');
-const kicker = document.querySelector('#slideKicker');
-const current = document.querySelector('#currentSlide');
-let index = 0;
-function showSlide(next) {
-  index = (next + slides.length) % slides.length;
-  const slide = slides[index];
-  slides.forEach((item, i) => item.classList.toggle('active', i === index));
-  dots.forEach((item, i) => item.classList.toggle('active', i === index));
-  title.innerHTML = slide.dataset.title.replace(' ', ' <br>');
-  copy.textContent = slide.dataset.copy;
-  kicker.textContent = slide.dataset.kicker;
-  current.textContent = String(index + 1).padStart(2, '0');
-}
-slides.forEach(slide => { slide.style.backgroundImage = `url("${slide.dataset.image}")`; });
-document.querySelector('#next').addEventListener('click', () => showSlide(index + 1));
-document.querySelector('#previous').addEventListener('click', () => showSlide(index - 1));
-dots.forEach((dot, i) => dot.addEventListener('click', () => showSlide(i)));
-setInterval(() => showSlide(index + 1), 6500);
-=======
 const heroSlides = [
   { image:'assets/hero-residential.png', label:'RESIDENTIAL SOLAR', title:'Power Your Home<br><i>with the Sun.</i>', text:'Smart, reliable and affordable solar solutions for Kerala homes.', cta:'Explore Residential Solar', href:'services.html' },
   { image:'assets/hero-solar-farm.png', label:'SOLAR FOR BUSINESS', title:'Turn Sunshine Into<br><i>Sustainable Power.</i>', text:'High-performance solar solutions for businesses and industries.', cta:'Explore Solar Solutions', href:'services.html' },
@@ -156,4 +132,47 @@ if (whyBrightwayNav) {
   whyBrightwayNav.textContent = 'Why Brightway';
   whyBrightwayNav.setAttribute('href', '#why-brightway');
 }
->>>>>>> 178c787 (Initial Brightway Solar website)
+const socialIcons = [
+  '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="fill-dot"/></svg>',
+  '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h3l.5-4H14V7c0-1.2.4-2 2.2-2H18V1.5c-.7-.1-1.6-.2-2.8-.2C12.4 1.3 10 3 10 6.5V9H7v4h3v8z" class="fill-icon"/></svg>'
+];
+document.querySelectorAll('.social-pending li').forEach((item, index) => {
+  item.textContent = '';
+  item.setAttribute('aria-label', index === 0 ? 'Instagram' : 'Facebook');
+  item.setAttribute('title', index === 0 ? 'Instagram' : 'Facebook');
+  const icon = document.createElement('span');
+  icon.className = 'social-icon';
+  icon.innerHTML = socialIcons[index] || '';
+  item.prepend(icon);
+});
+const workingHours = document.querySelector('.contact-list li:nth-child(4) span:last-child');
+if (workingHours) workingHours.textContent = '9 AM–7 PM';
+const headerBrand = document.querySelector('.header .brand');
+if (headerBrand) {
+  headerBrand.innerHTML = '<img src="assets/brightway-logo.png" alt="Bright Way Solar">';
+  headerBrand.setAttribute('aria-label', 'Bright Way Solar home');
+}
+const headerNav = document.querySelector('.header nav');
+if (headerNav) {
+  headerNav.innerHTML = '<a href="#services">Our Services</a><a href="#why-brightway">Why Brightway</a><a href="#contact">Contact</a>';
+}
+const headerQuote = document.querySelector('.header .quote-button');
+if (headerQuote) headerQuote.innerHTML = 'Get Free Quote <b>→</b>';
+const consultationForm = document.querySelector('#contact form');
+if (consultationForm) {
+  const formLabels = [...consultationForm.querySelectorAll('label')];
+  [formLabels[0], formLabels[1]].forEach(label => {
+    if (!label) return;
+    const input = label.querySelector('input');
+    if (input) input.required = true;
+    const requiredMark = document.createElement('span');
+    requiredMark.className = 'required-mark';
+    requiredMark.textContent = ' *';
+    label.insertBefore(requiredMark, input);
+  });
+  if (formLabels[1] && formLabels[2]) {
+    const billLabel = document.createElement('label');
+    billLabel.innerHTML = 'Average Electricity Bill<span class="required-mark"> *</span><input type="number" name="averageElectricityBill" min="0" step="1" inputmode="numeric" placeholder="Average monthly bill (₹)" required>';
+    consultationForm.insertBefore(billLabel, formLabels[2]);
+  }
+}

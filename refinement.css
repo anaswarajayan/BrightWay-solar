@@ -241,3 +241,42 @@
 .process-steps article>div svg{width:48px;height:48px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .process-panel{background:#FFF8EA;border:1px solid #EADFC8;border-top:5px solid #F26B45;box-shadow:0 22px 48px rgba(55,43,23,.10)}
 .featured-project .project-nav{display:none}
+.social-pending li{align-items:center;justify-content:flex-start!important;gap:12px!important}.social-pending li:before{display:none}.social-pending small{margin-left:auto}.social-icon{width:34px;height:34px;flex:0 0 34px;display:grid;place-items:center;border:1px solid #ffce43;border-radius:50%;color:#ffce43}.social-icon svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8}.social-icon .fill-dot,.social-icon .fill-icon{fill:currentColor;stroke:none}
+.social-pending{display:flex;gap:12px}.social-pending li{width:auto;margin:0!important}
+@media(min-width:651px) and (max-width:1150px){.site-footer .footer-grid>.footer-column:nth-child(5){grid-column:1/-1}.site-footer .footer-grid>.footer-column:nth-child(5) .contact-list{display:grid;grid-template-columns:.8fr 1.25fr 1.7fr .8fr;gap:24px;align-items:start}.site-footer .footer-grid>.footer-column:nth-child(5) .contact-list li{margin:0}}
+@media(min-width:651px) and (max-width:1150px){.site-footer .footer-grid>.footer-column:nth-child(5){grid-column:auto}.site-footer .footer-grid>.footer-column:nth-child(5) .contact-list{display:grid;grid-template-columns:1fr;gap:15px}.site-footer .footer-grid>.footer-column:nth-child(5) .contact-list li{margin:0}}
+.footer-column ul.social-pending{display:flex;flex-direction:row;align-items:center;gap:12px}
+.header .brand{width:230px;height:72px;display:flex;align-items:center;overflow:hidden}.header .brand img{display:block;width:100%;height:100%;object-fit:contain;object-position:left center}@media(max-width:850px){.header .brand{width:178px;height:58px}}
+.header nav{margin-left:auto;margin-right:46px;display:grid;grid-template-columns:repeat(3,max-content);align-items:center;gap:34px}
+.header nav a{padding:12px 4px;color:#102A43;font:800 12.5px/1.2 Manrope,sans-serif;letter-spacing:.35px;transition:color .25s ease,transform .25s ease}
+.header nav a:hover{color:#F26B45;transform:translateY(-2px)}
+.header nav a:after{bottom:4px;height:2px;background:#F26B45}
+@media(min-width:851px) and (max-width:1050px){.header .brand{width:190px}.header nav{margin-right:24px;gap:20px}.header nav a{font-size:11px}.header .quote-button{padding-left:17px;padding-right:17px}}
+
+/* Rounded premium navigation */
+.header{top:8px;left:1.2%;width:97.6%;height:92px;padding:8px 22px;background:#172B46;border:1px solid rgba(255,255,255,.08);border-radius:48px;box-shadow:none;color:#fff}
+.header .brand{width:186px;height:74px;padding:7px 12px;background:#fff;border-radius:27px;overflow:hidden;flex:0 0 186px}
+.header .brand img{width:100%;height:100%;object-fit:contain;object-position:center}
+.header nav{margin-left:auto;margin-right:25px;display:grid;grid-template-columns:repeat(4,max-content);gap:34px}
+.header nav a{padding:12px 2px;color:#AEB9C8;font:600 15px/1.2 'DM Sans',sans-serif;text-transform:none;letter-spacing:0}
+.header nav a:hover{color:#fff;transform:translateY(-2px)}.header nav a:after{bottom:3px;background:#FFB52E}
+.header .quote-button{padding:15px 23px;border-radius:28px;background:linear-gradient(90deg,#FF7A3D,#FFBC2D);color:#fff;box-shadow:none;font:700 14px/1 Manrope;text-transform:none;white-space:nowrap}
+.header .quote-button:hover{background:linear-gradient(90deg,#F26B45,#FFAA20);transform:translateY(-2px)}
+@media(min-width:851px) and (max-width:1050px){.header{padding-left:14px;padding-right:14px}.header .brand{width:160px;flex-basis:160px;height:68px}.header nav{gap:18px;margin-right:17px}.header nav a{font-size:12px}.header .quote-button{padding:14px 17px;font-size:12px}}
+@media(max-width:850px){.header{top:7px;left:10px;width:calc(100% - 20px);height:70px;padding:6px 12px;border-radius:36px}.header .brand{width:145px;height:56px;flex-basis:145px;padding:5px 9px;border-radius:21px}.header .menu{color:#fff}}
+
+/* Light full-width navigation reference */
+.header{top:0;left:0;width:100%;height:110px;padding:0 6.2%;background:#F4F4F1;border:0;border-bottom:1px solid #E2E4E2;border-radius:0;box-shadow:none;color:#102A43}
+.header .brand{width:184px;height:94px;flex:0 0 184px;padding:0;background:transparent;border-radius:0;overflow:visible}
+.header .brand img{width:100%;height:100%;object-fit:contain;object-position:left center}
+.header nav{margin-left:auto;margin-right:72px;display:grid;grid-template-columns:repeat(3,max-content);gap:32px}
+.header nav a{padding:14px 3px;color:#102A43;font:800 12.5px/1.2 Manrope,sans-serif;text-transform:uppercase;letter-spacing:0}
+.header nav a:hover{color:#F26B45;transform:translateY(-2px)}.header nav a:after{bottom:5px;background:#F26B45}
+.header .quote-button{min-width:198px;padding:27px 22px;border-radius:5px;background:#EF744A;color:#fff;box-shadow:0 10px 25px rgba(239,116,74,.16);font:800 12px/1 Manrope;text-transform:uppercase;text-align:center}
+.header .quote-button:hover{background:#D95F38;transform:translateY(-2px)}
+@media(min-width:851px) and (max-width:1050px){.header{height:98px;padding:0 4%}.header .brand{width:165px;height:84px;flex-basis:165px}.header nav{gap:22px;margin-right:28px}.header nav a{font-size:11px}.header .quote-button{min-width:168px;padding:24px 16px;font-size:11px}}
+@media(max-width:850px){.header{top:0;left:0;width:100%;height:72px;padding:0 18px;border-radius:0}.header .brand{width:150px;height:64px;flex-basis:150px;padding:0;background:transparent;border-radius:0}.header .menu{color:#102A43}}
+.contact .required-mark{color:#F26B45;font-weight:800}.contact input:required:invalid:not(:placeholder-shown){border-bottom-color:#F26B45}.contact input:required:valid{border-bottom-color:#2E9B61}
+.contact form .solid-button{border-radius:5px}
+.header nav{margin-left:42px;margin-right:auto;gap:24px}.header nav a{padding:10px 5px;font-size:13px;letter-spacing:.25px;transition:color .25s ease}.header nav a:hover{color:#F26B45}.header nav a:after{bottom:3px;height:2px;background:#F26B45}
+@media(max-width:1000px){.header nav{margin-left:24px;gap:14px}.header nav a{font-size:12px}}
