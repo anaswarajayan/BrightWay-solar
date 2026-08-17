@@ -1,0 +1,47 @@
+/* Service-card imagery and interaction polish */
+.commercial-image {
+  background-image: url('https://images.unsplash.com/photo-1548337138-e87d889cc369?auto=format&fit=crop&w=1000&q=88');
+}
+
+.service-grid article {
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform .32s ease, box-shadow .32s ease;
+}
+
+.service-grid article:hover,
+.service-grid article:focus-within {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 35px rgba(0, 0, 0, .28);
+}
+
+.service-image {
+  position: relative;
+  transition: transform .5s ease, filter .5s ease;
+}
+
+.service-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(18,47,71,0), rgba(18,47,71,.28));
+  opacity: 0;
+  transition: opacity .35s ease;
+}
+
+.service-grid article:hover .service-image,
+.service-grid article:focus-within .service-image {
+  transform: scale(1.08);
+  filter: saturate(1.15) contrast(1.04);
+}
+
+.service-grid article:hover .service-image::after,
+.service-grid article:focus-within .service-image::after { opacity: 1; }
+
+.service-copy a { display: inline-block; transition: transform .25s ease, color .25s ease; }
+.service-grid article:hover .service-copy a,
+.service-grid article:focus-within .service-copy a { transform: translateX(6px); color: var(--orange); }
+
+@media (prefers-reduced-motion: reduce) {
+  .service-grid article, .service-image, .service-copy a { transition: none; }
+}

@@ -1,0 +1,27 @@
+/* Sunlit premium palette */
+:root { --ink:#11233e; --lime:#ffd34e; --cream:#fff9ec; --warm:#f6e2c2; --coral:#ec704b; }
+
+.topline { background:#0b1930; color:#f9e8bd; }
+.nav-wrap, .hero, .solutions, footer { background:#11233e; }
+.hero { background:radial-gradient(circle at 83% 28%, #344d75 0, #11233e 39%), #11233e; }
+.hero h1 i, .solutions h2 i { color:#ffd34e; }
+.hero-photo { filter:saturate(1.15) contrast(1.04); }
+.sun { background:#ffd34e; box-shadow:0 0 50px rgba(255,211,78,.35); }
+.sun-orbit { border-color:rgba(255,211,78,.28); }
+.primary, .nav-cta { background:#ffd34e; color:#11233e; }
+.energy-card { background:#fff3cc; color:#11233e; box-shadow:0 16px 35px rgba(0,0,0,.18); }
+.bolt, .intro h2 i, .savings h2 i, .arrow-link b, .calculator output { color:#ec704b; }
+.avatars span { border-color:#11233e; }
+.side-note, .text-link span, .solution p, .solution a b { color:#ffd34e; }
+.intro { background:#fff9ec; }
+.values article { border-color:#d8cbb4; }
+.solutions { background:linear-gradient(135deg,#11233e,#162d4d); }
+.solution { border-radius:2px; }
+.saving-copy { background:linear-gradient(135deg,#f6e2c2,#fff0d4); }
+.saving-image { filter:saturate(1.1); }
+.dark { background:#11233e; }
+.cta { background:linear-gradient(110deg,#e86745,#f58d54); }
+.lime { background:#ffd34e; color:#11233e; }
+footer { background:#0b1930; }
+
+@media (max-width:760px) { .nav-wrap nav.open { background:#11233e; } }
